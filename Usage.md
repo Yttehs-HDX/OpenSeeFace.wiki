@@ -14,6 +14,12 @@ sudo pacman -S uv
 pipx install uv
 ```
 
+## Install Dependencies
+
+```bash
+make setup
+```
+
 ## Configure Vtuber Studio
 
 Refer to
