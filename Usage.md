@@ -16,6 +16,8 @@ pipx install uv
 
 ## Install Dependencies
 
+Clone the repo first.
+
 ```bash
 make setup
 ```
